@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bloco verde/amarelo/azul desenhado em vetor, sem imagem externa -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- face de cima (verde) -->
+    <path
+        android:fillColor="#2FA84F"
+        android:pathData="M54,18 L88,36 L54,54 L20,36 Z" />
+    <!-- face esquerda (amarelo) -->
+    <path
+        android:fillColor="#FFD23F"
+        android:pathData="M20,36 L54,54 L54,92 L20,74 Z" />
+    <!-- face direita (azul) -->
+    <path
+        android:fillColor="#1E6FD9"
+        android:pathData="M88,36 L54,54 L54,92 L88,74 Z" />
+    <!-- brilho do topo -->
+    <path
+        android:fillColor="#7ED957"
+        android:pathData="M54,26 L76,37 L54,48 L32,37 Z" />
+    <!-- circulo branco no meio, estilo bandeira -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,60 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+</vector>
